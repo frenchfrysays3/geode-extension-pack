@@ -3,6 +3,8 @@
   "displayName": "Geode Extension Pack",
   "description": "An Extension pack with recommended extensions for Geode",
   "version": "0.0.1",
+  "publisher": "frenchfrysays",
+  "author": "frenchfrysays",
   "engines": {
     "vscode": "^1.104.0"
   },
