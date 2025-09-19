@@ -1,0 +1,15 @@
+{
+  "name": "geode-extension-pack",
+  "displayName": "Geode Extension Pack",
+  "description": "An Extension pack with recommended extensions for Geode",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "extensionPack": [ 
+    "publisher.extensionName"
+  ]
+}
