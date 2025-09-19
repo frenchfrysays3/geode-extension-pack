@@ -10,6 +10,11 @@
     "Extension Packs"
   ],
   "extensionPack": [ 
-    "publisher.extensionName"
+    "ms-vscode.cpptools",
+    "ms-vscode.cpptools-themes",
+    "ms-vscode.cmake-tools",
+    "GeodeSDK.geode",
+    "github.vscode-github-actions",
+    "oderwat.indent-rainbow"
   ]
 }
